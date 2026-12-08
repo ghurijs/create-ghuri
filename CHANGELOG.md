@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-alpha.1
 
 - "Add a GraphQL API?" prompt and `--graphql` / `--no-graphql` (default no): runs `startProject({ graphql: true })` from `@ghuri/cli`, adding `@ghuri/graphql`, `src/schema.ts` and `/graphql/`.
 - `engines.node` is `>=22.12`: the projects it creates use Hono 5, which needs Node.js 22.12+.

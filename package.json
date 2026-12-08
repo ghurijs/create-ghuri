@@ -1,6 +1,6 @@
 {
   "name": "create-ghuri",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "description": "Create a new Ghuri project: npm create ghuri@latest",
   "type": "module",
   "license": "MIT",
