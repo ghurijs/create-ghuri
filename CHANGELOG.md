@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-alpha.2
+
+- Requires `@ghuri/cli` 0.1.0-alpha.10, whose template has Smart Placement, minify and source maps. `npm create ghuri`
+  reuses npx's cached copy while this package's version is unchanged, old CLI included, so `create-ghuri` is now released
+  with every CLI release.
+
 ## 0.1.0-alpha.1
 
 - "Add a GraphQL API?" prompt and `--graphql` / `--no-graphql` (default no): runs `startProject({ graphql: true })` from `@ghuri/cli`, adding `@ghuri/graphql`, `src/schema.ts` and `/graphql/`.
