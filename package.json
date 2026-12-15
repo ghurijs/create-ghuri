@@ -1,6 +1,6 @@
 {
   "name": "create-ghuri",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "description": "Create a new Ghuri project: npm create ghuri@latest",
   "type": "module",
   "license": "MIT",
@@ -54,7 +54,7 @@
     "format": "biome format --write src test"
   },
   "dependencies": {
-    "@ghuri/cli": "^0.1.0-alpha.10",
+    "@ghuri/cli": "^0.1.0-alpha.11",
     "@clack/prompts": "^1.9.0",
     "picocolors": "^1.1.1"
   },
