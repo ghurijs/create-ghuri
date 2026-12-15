@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-alpha.3
+
+- Requires `@ghuri/cli` 0.1.0-alpha.11, whose new projects use `@ghuri/orm` 0.1.0-alpha.14 and `@ghuri/rest`
+  0.1.0-alpha.6 (exact 64-bit integers).
+
 ## 0.1.0-alpha.2
 
 - Requires `@ghuri/cli` 0.1.0-alpha.10, whose template has Smart Placement, minify and source maps. `npm create ghuri`
